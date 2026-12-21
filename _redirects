@@ -14,6 +14,15 @@ https://www.weloverhome.com/    /ilove-rhome-example.html    200!
 https://welovemyhometown.com/    /welovemyhometown.html    200!
 https://www.welovemyhometown.com/    /welovemyhometown.html    200!
 
+# WeLoveMyHometown video page: welovemyhometown.com/video shows the page hosted on
+# a separate Netlify site, with no visible redirect. The mp4 line is needed because
+# the page asks for wlmh-video.mp4 on this domain. Forced (200!) so the old copy
+# of that file in this repo never gets served.
+https://welovemyhometown.com/video    https://astonishing-paprenjak-505793.netlify.app/    200!
+https://www.welovemyhometown.com/video    https://astonishing-paprenjak-505793.netlify.app/    200!
+https://welovemyhometown.com/wlmh-video.mp4    https://astonishing-paprenjak-505793.netlify.app/wlmh-video.mp4    200!
+https://www.welovemyhometown.com/wlmh-video.mp4    https://astonishing-paprenjak-505793.netlify.app/wlmh-video.mp4    200!
+
 # Custom domain for Carly Harrison's Robson page — routes to the generic
 # multi-tenant directory template (not a bespoke build like Rhome's), scoped
 # to her real slug robson-ranch-2. Same root-path-only, forced-200 pattern.
